@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" role="img" aria-labelledby="title desc">
+  <title id="title">CSMEX</title>
+  <desc id="desc">Centro de Servicio Mexico</desc>
+  <defs>
+    <linearGradient id="cyan" x1="0" x2="1">
+      <stop offset="0" stop-color="#16b8ee"/>
+      <stop offset="1" stop-color="#0879bf"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#dbeaf4"/>
+      <stop offset="1" stop-color="#7e8994"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="8" dy="10" stdDeviation="5" flood-color="#001833" flood-opacity=".45"/>
+    </filter>
+  </defs>
+  <path d="M40 38h615l48 41h-48v-17H79c-28 0-48 20-48 49s20 49 48 49h18v23H77c-45 0-77-30-77-72s32-73 77-73h-37z" fill="url(#cyan)"/>
+  <path d="M72 85h546v92H72z" fill="#003b84"/>
+  <text x="113" y="61" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#fff" letter-spacing="1">CENTRO DE SERVICIO MEXICO</text>
+  <text x="132" y="158" font-family="Inter, Arial, sans-serif" font-size="107" font-weight="900" fill="url(#steel)" filter="url(#shadow)">CSMEX</text>
+  <path d="M668 42l58 37-58 37v-22h-30V64h30z" fill="url(#cyan)"/>
+  <path d="M728 49l22 15-22 15m0 1l22 15-22 15" fill="none" stroke="#16b8ee" stroke-width="8" stroke-linecap="round"/>
+</svg>
